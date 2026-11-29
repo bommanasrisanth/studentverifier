@@ -1,0 +1,6 @@
+{
+  "name": "CampusVerify — Student ID Verification System",
+  "description": "A three-layer web application for validating, verifying, and managing institutional student IDs with role-based administration and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
